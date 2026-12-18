@@ -1,6 +1,6 @@
 # MYTHOS
 
-Proyecto de Lengua Latina y su literatura: moda y mitología griega.
+Proyecto de Lengua Latina y su Literatura: moda y mitología griega.
 
 **Web:** https://mend0x.github.io/MYTHOS/
 
@@ -12,7 +12,7 @@ Todo el trabajo de este proyecto (la colección, los diseños, los textos y la i
 - Miriam Méndez Pérez
 - Jimena Saro Correa
 
-Asignatura: Lengua Latina y su literatura.
+Asignatura: Lengua Latina y su Literatura.
 
 Este repositorio solo aloja la página web para poder mostrarla públicamente. Estar publicado en esta cuenta no implica ninguna autoría sobre el contenido, que pertenece por completo a las autoras.
 
