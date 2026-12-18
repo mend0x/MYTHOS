@@ -1,7 +1,20 @@
 # MYTHOS
 
 Proyecto de Lengua Latina y su literatura: moda y mitología griega.
-Trabajo realizado por María Candela Gargallo Torres, Miriam Méndez Pérez y Jimena Saro Correa.
+
+**Web:** https://mend0x.github.io/MYTHOS/
+
+## Autoría
+
+Todo el trabajo de este proyecto (la colección, los diseños, los textos y la investigación) ha sido realizado por:
+
+- María Candela Gargallo Torres
+- Miriam Méndez Pérez
+- Jimena Saro Correa
+
+Asignatura: Lengua Latina y su literatura.
+
+Este repositorio solo aloja la página web para poder mostrarla públicamente. Estar publicado en esta cuenta no implica ninguna autoría sobre el contenido, que pertenece por completo a las autoras.
 
 Web estática (HTML, CSS y JavaScript sin dependencias) preparada para GitHub Pages.
 
